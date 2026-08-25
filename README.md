@@ -49,7 +49,7 @@ python building-generator/test_headless.py
 
 ## Автор
 
-<Алексей> — начинающий Technical Artist / 3D-инструменталист.
+Алексей — начинающий Technical Artist / 3D-инструменталист.
 Стек: Blender (bmesh, bpy), Python, автоматизация пайплайна, тесты.
 
 ## Лицензия
